@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>E-commerce Demo</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">ShopDemo</div>
+    <div class="search">
+      <input id="searchInput" type="search" placeholder="Search products..." />
+    </div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <div id="authArea">
+        <button id="loginBtn" class="btn">Login</button>
+        <button id="registerBtn" class="btn">Register</button>
+      </div>
+      <div id="userArea" style="display:none">
+        <span id="usernameDisplay"></span>
+        <button id="logoutBtn" class="btn">Logout</button>
+      </div>
+      <button id="cartToggle" class="cart-btn">Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="products" class="grid"></section>
+  </main>
+
+  <aside id="cartPanel" class="cart-panel">
+    <h3>Your Cart</h3>
+    <div id="cartItems"></div>
+    <div class="cart-actions">
+      <div class="total">Total: $<span id="cartTotal">0.00</span></div>
+      <button id="checkoutBtn" class="primary">Checkout</button>
+    </div>
+  </aside>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close">×</button>
+      <img id="modalImg" src="" alt="" />
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <div class="price">$<span id="modalPrice"></span></div>
+      <button id="addToCartBtn" class="primary">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Auth modal -->
+  <div id="authModal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeAuth" class="close">×</button>
+      <h2 id="authTitle">Login</h2>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <input id="authUsername" placeholder="username" />
+        <input id="authPassword" placeholder="password" type="password" />
+        <div style="display:flex;gap:8px">
+          <button id="authSubmit" class="primary">Submit</button>
+          <button id="switchAuth" class="btn">Switch to Register</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
