@@ -1,5 +1,8 @@
 # Project Development Prompts Log
 
+
+# my prompts to the ai 
+
 ## Initial Setup and Basic Implementation
 1. "Hi I want to create a E commerce web site in a short period of time , help me quickly build website with containing search bar to explore products , view products details and manage a shopping cart. The site should have resposive UI, a lightweight backend to handle data operations and basic state management for cart functionality"
 
@@ -15,6 +18,12 @@
 
 6. "make another file for storing the prompts what i have given, to you, keep it same as what i gave (prompts)"
 
+
+
+
+# Development Progress Summary BY AI 
+
+ 
 ## Key Requirements Gathered from Prompts
 1. Quick E-commerce implementation
 2. Core Features:
